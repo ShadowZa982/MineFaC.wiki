@@ -1,1 +1,1 @@
-Hi
+Bản quyền thuộc về MineFac Community
