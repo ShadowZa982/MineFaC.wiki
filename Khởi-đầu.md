@@ -1,5 +1,6 @@
-## Khi bắt đầu vào server bạn sẽ được hồi sinh tại điểm chính đó là Lobby Spawn
-## Tại khu vực này sẽ có các khu vực nhỏ như
+## Hướng dẫn cơ bản
+
+Khi bắt đầu vào server bạn sẽ được hồi sinh tại điểm chính đó là Lobby Spawn tại khu vực này sẽ có các khu vực nhỏ như
 * Khu Afk
 * Khu Trade
 * Khu crate
@@ -18,6 +19,7 @@ Một bộ kit khởi đầu cho người mới gồm có:
 Tại sảnh chính, sẽ có một Npc hướng dẫn cơ bản hay còn gọi là giới thiệu sơ quát 
 Khi tương tác npc sẽ trả lời lại bạn và hướng dẫn bạn một số các tính năng cơ bản của server để giúp bạn dễ dàng làm quen
 
+## Lệnh cơ bản
 Các lệnh bạn có thể sử dụng trong server:
 
 1. **/menu** 
@@ -37,6 +39,8 @@ Các lệnh bạn có thể sử dụng trong server:
  - **/tpcancel** từ chối dịch chuyển từ một người khác.
  - **/tpatoogle** để tắt, bật yêu cầu dịch chuyển đến bản thân.
 
+
+## Chức năng cơ bản
 5. **AngleChest**
 - Khi bạn chết sẽ có một cái giương xuất hiện, và cái rương đó sẽ gom đồ của bạn lại để tránh mất khi bạn chết.
 - **/anglechest tp** để dịch chuyện đến chết.
