@@ -2,3 +2,4 @@
 1. [Tổng quan Server MineFaC](https://github.com/ShadowZa982/MineFaC/wiki/T%E1%BB%95ng-quan)
 2. [Hướng dẫn bắt đầu nhanh](https://github.com/ShadowZa982/MineFaC/wiki/Kh%E1%BB%9Fi-%C4%91%E1%BA%A7u)
 3. Các chức năng
+4. 
