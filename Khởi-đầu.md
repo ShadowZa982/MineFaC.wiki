@@ -59,6 +59,10 @@ Các lệnh bạn có thể sử dụng trong server:
  - Thêm các món vật phẩm cường hoá vũ khí và giáp mạnh mẽ
  - Skill kỹ năng của từng item
 
+5. **CustomeEnchanted**
+- Thêm vô vàn các loại Enchant mới vào game
+- Có thể lấy được từ việc trao đổi đồ với thương nhân tại khu Trade
+
 ## Khu vực
 1. **Khu AFK**
 - Tại khu Afk bạn sẽ có thể nhận được money, token và các item dành cho việc trao đổi đồ
