@@ -1,5 +1,5 @@
-Khi bắt đầu vào server bạn sẽ được hồi sinh tại điểm chính đó là Lobby Spawn
-Tại khu vực này sẽ có các khu vực nhỏ như
+## Khi bắt đầu vào server bạn sẽ được hồi sinh tại điểm chính đó là Lobby Spawn
+## Tại khu vực này sẽ có các khu vực nhỏ như
 * Khu Afk
 * Khu Trade
 * Khu crate
