@@ -46,13 +46,27 @@ Các lệnh bạn có thể sử dụng trong server:
 - **/anglechest tp** để dịch chuyện đến chết.
 - **/anglechest unlock** để mở khoá chest của bạn.
 
-2. **Khu AFK**
+2. **McMMO**
+- Trải nghiệm Skills và những hiệu ứng cùng với level của các cấp độ khác nhau, khi bạn làm một tiến trình nào đó, McMMO sẽ nhận biết và học chức năng đó để cải thiện và nâng cấp level của người chơi.
+
+3. **Realisticsurvival**
+- Trải nghiệm một chế độ Survivall SMP mới có các tính năng độc đáo cùng với các item mới, bạn có thể tham khảo tại đây
+
+4. **MmoItem**
+- Custom thêm các item có sức mạnh và khả năng mạnh mẽ hơn vanilla minecraft.
+ - Tuỳ chỉnh giáp sức mạnh độc đáo
+ - Tuỳ chỉnh Vũ khí Mạnh mẽ với nhiều tính năng độc đáo
+ - Thêm các món vật phẩm cường hoá vũ khí và giáp mạnh mẽ
+ - Skill kỹ năng của từng item
+
+## Khu vực
+1. **Khu AFK**
 - Tại khu Afk bạn sẽ có thể nhận được money, token và các item dành cho việc trao đổi đồ
 - Thời gian rơi vào 10phút cho mỗi lần afk.
 
-3. **Khu Trade**
+2. **Khu Trade**
 - Tại khu vực này, bạn sẽ sử dụng các item kiếm được để đổi cũng như nâng cấp đồ.
 
-4. **Khu Crate**
+3. **Khu Crate**
 - Thích thú với cảm giác may mắn, khu vực Crate sẽ đem đến điều đó cho bạn, chỉ cần bạn có một chiếc key để mở chúng.
 - lấy bằng cách trao đổi và chết tạo đồ để đổi ra key quay hoặc mua tại mục Key Crate trong menu.
