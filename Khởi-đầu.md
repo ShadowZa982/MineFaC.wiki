@@ -6,6 +6,15 @@ Tại khu vực này sẽ có các khu vực nhỏ như
 
 Và chức năng Rtp hay có tên gọi khác là _Random teleport_
 
+Một bộ kit khởi đầu cho người mới gồm có:
+-  X1 kiếm sắt
+-  x1 Rìu sắt
+-  X1 Cúp sắt
+-  X1 Xẻng sắt
+-  X1 Bộ giáp vải
+-  x15 Cây đuốc
+-  Thịt chín và thịt chưa chín
+
 Tại sảnh chính, sẽ có một Npc hướng dẫn cơ bản hay còn gọi là giới thiệu sơ quát 
 Khi tương tác npc sẽ trả lời lại bạn và hướng dẫn bạn một số các tính năng cơ bản của server để giúp bạn dễ dàng làm quen
 
@@ -16,21 +25,22 @@ Các lệnh bạn có thể sử dụng trong server:
 
 2. **/register, /login**
 - /register được sử dụng khi bạn vào máy chủ lần đều tiên, yêu cầu bạn sẽ phải đăng ký một mật khẩu với tài khoản minecraft của bạn để có thể chơi trong server.
-( lưu ý: /register mật khẩu 1 mật khẩu 2, ví dụ /register tester123 tester123) sau khi đăng nhập lần đầu tiên trên máy chủ. 
+( lưu ý: /register mật khẩu 1 mật khẩu 2, ví dụ /register tester123 tester123) sau khi đăng nhập lần đầu tiên trên máy chủ.
+- /login  
 
 3. **/rtp**
 - Mở menu Random Teleport để dịch chuyển đến các địa điểm khoing được xác định trước.
 
 4. **/Tpa**
 - Chức năng dịch chuyển dễ dàng dịch chuyển đến một người chơi khác.
- - /tpaccept chấp nhận dịch chuyển từ một người khác.
- - /tpcancel từ chối dịch chuyển từ một người khác.
- - /tpatoogle để tắt, bật yêu cầu dịch chuyển đến bản thân.
+ - **/tpaccept** chấp nhận dịch chuyển từ một người khác.
+ - **/tpcancel** từ chối dịch chuyển từ một người khác.
+ - **/tpatoogle** để tắt, bật yêu cầu dịch chuyển đến bản thân.
 
 5. **AngleChest**
 - Khi bạn chết sẽ có một cái giương xuất hiện, và cái rương đó sẽ gom đồ của bạn lại để tránh mất khi bạn chết.
-- /anglechest tp để dịch chuyện đến chết.
-- -anglechest unlock để mở khoá chest của bạn.
+- **/anglechest tp** để dịch chuyện đến chết.
+- **/anglechest unlock** để mở khoá chest của bạn.
 
 6. **Khu AFK**
 - Tại khu Afk bạn sẽ có thể nhận được money, token và các item dành cho việc trao đổi đồ
