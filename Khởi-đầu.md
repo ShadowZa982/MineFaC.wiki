@@ -41,18 +41,18 @@ Các lệnh bạn có thể sử dụng trong server:
 
 
 ## Chức năng cơ bản
-5. **AngleChest**
+1. **AngleChest**
 - Khi bạn chết sẽ có một cái giương xuất hiện, và cái rương đó sẽ gom đồ của bạn lại để tránh mất khi bạn chết.
 - **/anglechest tp** để dịch chuyện đến chết.
 - **/anglechest unlock** để mở khoá chest của bạn.
 
-6. **Khu AFK**
+2. **Khu AFK**
 - Tại khu Afk bạn sẽ có thể nhận được money, token và các item dành cho việc trao đổi đồ
 - Thời gian rơi vào 10phút cho mỗi lần afk.
 
-7. **Khu Trade**
+3. **Khu Trade**
 - Tại khu vực này, bạn sẽ sử dụng các item kiếm được để đổi cũng như nâng cấp đồ.
 
-8. **Khu Crate**
+4. **Khu Crate**
 - Thích thú với cảm giác may mắn, khu vực Crate sẽ đem đến điều đó cho bạn, chỉ cần bạn có một chiếc key để mở chúng.
 - lấy bằng cách trao đổi và chết tạo đồ để đổi ra key quay hoặc mua tại mục Key Crate trong menu.
