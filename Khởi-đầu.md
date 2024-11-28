@@ -39,6 +39,8 @@ Các lệnh bạn có thể sử dụng trong server:
  - **/tpcancel** từ chối dịch chuyển từ một người khác.
  - **/tpatoogle** để tắt, bật yêu cầu dịch chuyển đến bản thân.
 
+5. **/spawn**
+- Dịch chuyển về sảnh lobby spawn hoặc có thể sử dụng thông qua /menu.
 
 ## Chức năng cơ bản
 1. **AngleChest**
