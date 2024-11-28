@@ -22,3 +22,4 @@
 
 ## Khu vực Craft
 - Tại khu vực này sẽ xuất hiện các Npc hỗ trợ bạn chế tạo ra các item hoặc món đồ mà Vanilla Minecraft không thể chế tạo.
+> Để chế tạo các item hoặc các vũ khí, giáp bạn sẽ cần phải có đủ nhiên liệu để chế tạo, các vật phẩm này đều không thể sử dụng bàn Crafting tabel để tạo ra các item đó.
