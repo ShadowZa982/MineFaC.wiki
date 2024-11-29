@@ -18,7 +18,7 @@
 ## Khu vực Crate
 - Tại khu vực này bạn sẽ sử dụng các key mà bạn lấy được để quay Crate may mắn, tỷ lệ của những Rương Crate này tuỳ thuộc vào độ hiếm của vật phẩm trong mỗi Rương Crate mà bạn có thể quay.
 
-> key có thể được lấy từ việc chế tạo mảnh Amthemist Tunic tại khu vực Craft và trade với thương nhân bán key hoặc mua trực tiếp trên shop key trong menu.
+> key có thể được lấy từ việc chế tạo mảnh Rathemist Tunic tại khu vực Craft và trade với thương nhân bán key hoặc mua trực tiếp trên shop key trong menu.
 
 ## Khu vực Craft
 - Tại khu vực này sẽ xuất hiện các Npc hỗ trợ bạn chế tạo ra các item hoặc món đồ mà Vanilla Minecraft không thể chế tạo.
