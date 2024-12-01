@@ -8,7 +8,7 @@
 1. [AngleChest](https://github.com/ShadowZa982/MineFaC/wiki/1.-AngleChest)
 2. [McMMO](https://github.com/ShadowZa982/MineFaC/wiki/2.-McMMO)
 3. [LifeStealCore](https://github.com/ShadowZa982/MineFaC/wiki/3.-LifeStealCore)
-4. MmoItem
+4. [MmoItem](https://github.com/ShadowZa982/MineFaC/wiki/4.-MmoItem)
 5. MmoCore
 6. AutoPickup
 7. ChatColor
