@@ -6,7 +6,7 @@
 
 # Danh sách các lệnh và cách sử dụng theo từng chức năng
 1. [AngleChest](https://github.com/ShadowZa982/MineFaC/wiki/1.-AngleChest)
-2. McMMO
+2. [McMMO](https://github.com/ShadowZa982/MineFaC/wiki/2.-McMMO)
 3. LifeStealCore
 4. MmoItem
 5. MmoCore
