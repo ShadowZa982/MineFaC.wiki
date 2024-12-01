@@ -25,10 +25,12 @@ Các lệnh bạn có thể sử dụng trong server:
 1. **/menu** 
 - Sử dụng để mở menu gui, tại đây sẽ có rất nhiều các chức năng, bạn có thể tham khảo tại đây để biết thêm chi tiết
 
-2. **/register, /login**
+2. **/register, /login, /totp**
 - /register được sử dụng khi bạn vào máy chủ lần đều tiên, yêu cầu bạn sẽ phải đăng ký một mật khẩu với tài khoản minecraft của bạn để có thể chơi trong server.
 ( lưu ý: /register mật khẩu 1 mật khẩu 2, ví dụ /register tester123 tester123) sau khi đăng nhập lần đầu tiên trên máy chủ.
-- /login  
+- /login mật khẩu của bạn 
+- /totp add tạo mã 2fa để bảo mật tài khoản của bạn hơn trong trường hợp bị lộ mật khẩu 
+- /2fa code (mã) nhập mã 2fa khi bản đăng nhập và đã liên kết với ứng dụng xác thực mã
 
 3. **/rtp**
 - Mở menu Random Teleport để dịch chuyển đến các địa điểm khoing được xác định trước.
@@ -42,7 +44,7 @@ Các lệnh bạn có thể sử dụng trong server:
 5. **/spawn**
 - Dịch chuyển về sảnh lobby spawn hoặc có thể sử dụng thông qua /menu.
 
-## Chức năng cơ bản
+## Chức năng chính trong server
 1. **AngleChest**
 - Khi bạn chết sẽ có một cái giương xuất hiện, và cái rương đó sẽ gom đồ của bạn lại để tránh mất khi bạn chết.
 - **/anglechest tp** để dịch chuyện đến chết.
@@ -51,19 +53,37 @@ Các lệnh bạn có thể sử dụng trong server:
 2. **McMMO**
 - Trải nghiệm Skills và những hiệu ứng cùng với level của các cấp độ khác nhau, khi bạn làm một tiến trình nào đó, McMMO sẽ nhận biết và học chức năng đó để cải thiện và nâng cấp level của người chơi.
 
-3. **Realisticsurvival**
-- Trải nghiệm một chế độ Survivall SMP mới có các tính năng độc đáo cùng với các item mới, bạn có thể tham khảo tại đây
+3. **LifeStealCore**
+- Trải nghiệm một chế độ Survivall SMP LifeSteal hoàn toàn mới.
 
 4. **MmoItem**
 - Custom thêm các item có sức mạnh và khả năng mạnh mẽ hơn vanilla minecraft.
- - Tuỳ chỉnh giáp sức mạnh độc đáo
- - Tuỳ chỉnh Vũ khí Mạnh mẽ với nhiều tính năng độc đáo
- - Thêm các món vật phẩm cường hoá vũ khí và giáp mạnh mẽ
- - Skill kỹ năng của từng item
+ - Tuỳ chỉnh giáp sức mạnh độc đáo.
+ - Tuỳ chỉnh Vũ khí Mạnh mẽ với nhiều tính năng độc đáo.
+ - Thêm các món vật phẩm cường hoá vũ khí và giáp mạnh mẽ.
+ - Skill kỹ năng của từng item.
 
-5. **CustomeEnchanted**
-- Thêm vô vàn các loại Enchant mới vào game
-- Có thể lấy được từ việc trao đổi đồ với thương nhân tại khu Trade
+5. **MmoCore**
+- Thêm 4 class vào để bạn trải nhiệm theo phong cách RPG MMO
+- Thêm Các lớp học kỹ năng mới.
+- Thêm Skill kỹ năng theo từng class mà bạn chọn.
+- Xem hướng dẫn sử dụng tại đây.
+
+6. **AutoPickup**
+- Thêm chức năng tự động nhặt đồ.
+- Xem hướng dẫn sử dụng tại đây.
+
+7. **ChatColor**
+- Tuỳ chỉnh màu chat theo cách riêng của bạn
+- Xem hướng dẫn sử dụng tại đây.
+
+8. **Clan**
+- Bổ xung thêm clan, tạo bang hội để đánh chiếm lãnh thổ nếu muốn.
+- Xem hướng dẫn sử dụng tại đây.
+
+9. **Claim**
+- Bạn muốn bảo vệ đất của bạn khỏi trộm cắp, không sao đã có Claim lo liệu việc này.
+- Xem hướng dẫn sử dụng tại đây.
 
 ## Khu vực
 1. **Khu AFK**
