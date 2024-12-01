@@ -5,7 +5,7 @@
 4. [Các khu vực trong server](https://github.com/ShadowZa982/MineFaC/wiki/C%C3%A1c-Khu-V%E1%BB%B1c-Trong-Server)
 
 # Danh sách các lệnh và cách sử dụng theo từng chức năng
-1. AngleChest
+1. [AngleChest](https://github.com/ShadowZa982/MineFaC/wiki/1.-AngleChest)
 2. McMMO
 3. LifeStealCore
 4. MmoItem
