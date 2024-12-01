@@ -25,7 +25,7 @@
 - Thêm Skill kỹ năng theo từng class mà bạn chọn.
 - Xem hướng dẫn sử dụng tại đây.
 
-## AutoPicku
+## AutoPickup
 - Thêm chức năng tự động nhặt đồ.
 - Xem hướng dẫn sử dụng tại đây.
 
