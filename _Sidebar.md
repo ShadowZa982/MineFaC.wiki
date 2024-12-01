@@ -12,5 +12,5 @@
 5. [MmoCore](https://github.com/ShadowZa982/MineFaC/wiki/5.-MmoCore)
 6. [AutoPickup](https://github.com/ShadowZa982/MineFaC/wiki/6.-AutoPickup)
 7. ChatColor
-8. Clan
+8. Team
 9. Claim
