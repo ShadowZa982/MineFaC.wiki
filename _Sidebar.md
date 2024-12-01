@@ -10,7 +10,7 @@
 3. [LifeStealCore](https://github.com/ShadowZa982/MineFaC/wiki/3.-LifeStealCore)
 4. [MmoItem](https://github.com/ShadowZa982/MineFaC/wiki/4.-MmoItem)
 5. [MmoCore](https://github.com/ShadowZa982/MineFaC/wiki/5.-MmoCore)
-6. AutoPickup
+6. [AutoPickup](https://github.com/ShadowZa982/MineFaC/wiki/6.-AutoPickup)
 7. ChatColor
 8. Clan
 9. Claim
